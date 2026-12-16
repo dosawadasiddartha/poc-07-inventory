@@ -1,0 +1,7 @@
+.env
+.venv*/
+venv/
+.coverage
+chroma_db/
+__pycache__/
+.pytest_cache/
